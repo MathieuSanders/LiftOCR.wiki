@@ -22,7 +22,7 @@ Built for:
 ## Why Was LiftOCR Created?
 
 This project was born out of a personal need:
-> *"I lost the original digital copy of a story I was published in. I needed to scan and recover it from a physical journal — accurately and cleanly."*
+> *"LiftOCR began because I once helped a stranger in medical distress at an airport — not for recognition, just because it was the right thing to do. That moment turned into an autobiographical story published in a literary journal. Years later, without a digital copy, I built LiftOCR to recover those words — and to help others recover theirs."*
 
 Most OCR tools are:
 - Black-box
