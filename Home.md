@@ -1,4 +1,3 @@
-
 # Welcome to LiftOCR  
 *Recover the story. Lift the words.*
 
@@ -19,6 +18,8 @@ Built for:
 - Extend or replace any module with your own logic
 - Run via Command Line *or* Windows GUI
 
+---
+
 ## Why Was LiftOCR Created?
 
 This project was born out of a personal need:
@@ -36,23 +37,30 @@ LiftOCR is:
 - Modular
 - Yours to shape.
 
+---
+
 ## Quick Start
 
 1. Clone the repository  
 2. Install requirements:
+
 ```
 pip install -r requirements.txt
 ```
 
 3. Run from the command line:
+
 ```
 python main.py --input path/to/image.jpg
 ```
 
 Or use the Windows GUI:
+
 ```
 python gui/app.py
 ```
+
+---
 
 ## Architecture Overview
 
@@ -63,15 +71,38 @@ Preprocess → Segment → Recognize → Postprocess → Output
 
 Each step is modular. Swap modules in `config/config.yaml` to change behavior.
 
+---
+
+## Project Management
+
+All planning and development activity is tracked in the GitHub Project board:
+
+[LiftOCR Development Roadmap](https://github.com/MathieuSanders/LiftOCR/projects)
+
+This public project board tracks:
+
+- Features
+- Architecture decisions
+- Active module development
+- Testing and documentation goals
+
+It reflects the same discipline used in professional software teams.
+
+---
+
 ## Documentation & Resources
 
 | Resource | Link |
 |----------|------|
 | Repository | https://github.com/MathieuSanders/LiftOCR |
+| Wiki Documentation | https://github.com/MathieuSanders/LiftOCR/wiki |
+| Project Board | https://github.com/MathieuSanders/LiftOCR/projects |
 | User Guide | Coming Soon |
 | Developer Guide | Coming Soon |
 | API Reference | Coming Soon |
 | Contributing | Coming Soon |
+
+---
 
 ## The Vision
 
@@ -80,6 +111,8 @@ LiftOCR isn't just a tool — it's a platform.
 Your stories, notes, and words should never be locked away or lost.
 
 LiftOCR helps bring them back.
+
+---
 
 ## Ready to Lift Words?
 
